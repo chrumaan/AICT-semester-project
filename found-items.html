@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This setting makes the layout fit both phones and computers. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lost &amp; Found Journal: a simple student project for exploring lost and found items.">
+  <title>Found Items | Lost &amp; Found Journal</title>
+  <!-- Google Fonts provides Quicksand. One stylesheet serves all six pages. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- The body class selects the accent colours for this page. -->
+<body class="page-terracotta">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The six navigation links are the main way to move around the website. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <strong>Lost &amp; Found</strong><span>THE JOURNAL</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="report-lost.html">Report Lost</a></li>
+          <li><a class="active" aria-current="page" href="found-items.html">Found Items</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- All entries are samples, so visitors are not shown a live service. -->
+    <section class="page-head container" aria-labelledby="page-title">
+      <p class="eyebrow">Found items</p>
+      <h1 id="page-title">Take a look around.</h1>
+      <p class="lead">Clear photos and simple details make each item easy to recognise.</p>
+      <p class="small">These entries and photos are illustrative project samples, not actual reports.</p>
+    </section>
+
+    <!-- Each article is one item. The shared CSS provides its photo frame. -->
+    <section class="section container" aria-label="Six sample found items">
+      <div class="polaroid-grid">
+        <!-- Photos use local files. Alt text describes each image for screen readers. -->
+        <article class="polaroid tilt-left">
+          <div class="photo photo-cream">
+            <img src="images/backpack.png" alt="Blue fabric backpack on a chair in a library" width="1536" height="1024" loading="lazy" decoding="async">
+          </div>
+          <div class="caption">
+            <span class="item-no">Item 01</span>
+            <h2>Blue backpack</h2>
+            <p>Library · Reading area</p>
+            <span class="sticker">Found!</span>
+          </div>
+        </article>
+
+        <article class="polaroid tilt-right">
+          <div class="photo photo-cream">
+            <img src="images/keys.png" alt="Silver keys with a red tag on a courtyard bench" width="1536" height="1024" loading="lazy" decoding="async">
+          </div>
+          <div class="caption">
+            <span class="item-no">Item 02</span>
+            <h2>House keys</h2>
+            <p>Courtyard · Benches</p>
+            <span class="sticker">Found!</span>
+          </div>
+        </article>
+
+        <article class="polaroid tilt-soft">
+          <div class="photo photo-cream">
+            <img src="images/headphones.png" alt="Black headphones resting on a study table" width="1536" height="1024" loading="lazy" decoding="async">
+          </div>
+          <div class="caption">
+            <span class="item-no">Item 03</span>
+            <h2>Black headphones</h2>
+            <p>Study room · Window table</p>
+            <span class="sticker">Found!</span>
+          </div>
+        </article>
+
+        <article class="polaroid tilt-right">
+          <div class="photo photo-cream">
+            <img src="images/notebook.png" alt="Red notebook on a lecture desk" width="1536" height="1024" loading="lazy" decoding="async">
+          </div>
+          <div class="caption">
+            <span class="item-no">Item 04</span>
+            <h2>Red notebook</h2>
+            <p>Lecture hall · Front row</p>
+            <span class="sticker claimed">Claimed!</span>
+          </div>
+        </article>
+
+        <article class="polaroid tilt-soft">
+          <div class="photo photo-cream">
+            <img src="images/suitcase.png" alt="Blue plastic carry-on suitcase in a reception area" width="1536" height="1024" loading="lazy" decoding="async">
+          </div>
+          <div class="caption">
+            <span class="item-no">Item 05</span>
+            <h2>Blue suitcase</h2>
+            <p>Main reception · Waiting area</p>
+            <span class="sticker">Found!</span>
+          </div>
+        </article>
+
+        <article class="polaroid tilt-left">
+          <div class="photo photo-cream">
+            <img src="images/umbrella.png" alt="Folded navy umbrella on a bench after rain" width="1536" height="1024" loading="lazy" decoding="async">
+          </div>
+          <div class="caption">
+            <span class="item-no">Item 06</span>
+            <h2>Navy umbrella</h2>
+            <p>Cafeteria · Outside bench</p>
+            <span class="sticker claimed">Claimed!</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- The footer keeps useful information together without extra links. -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-title">Lost &amp; Found Journal</div>
+        <p>A little care can make a big difference.</p>
+      </div>
+      <div class="footer-meta">
+        <p>ICT project · 2026</p>
+        <p>Rumaan · Aroosh · Fatima</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
