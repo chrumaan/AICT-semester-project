@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This setting makes the layout fit both phones and computers. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lost &amp; Found Journal: a simple student project for exploring lost and found items.">
+  <title>Report Lost | Lost &amp; Found Journal</title>
+  <!-- Google Fonts provides Quicksand. One stylesheet serves all six pages. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- The body class selects the accent colours for this page. -->
+<body class="page-terracotta">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The six navigation links are the main way to move around the website. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <strong>Lost &amp; Found</strong><span>THE JOURNAL</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" aria-current="page" href="report-lost.html">Report Lost</a></li>
+          <li><a href="found-items.html">Found Items</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- A short introduction explains what visitors can do here. -->
+    <section class="page-head container" aria-labelledby="page-title">
+      <p class="eyebrow">Report lost</p>
+      <h1 id="page-title">Tell us what went missing.</h1>
+      <p class="lead">Add any details you remember. You can leave fields blank.</p>
+    </section>
+
+    <section class="section container report-grid" aria-label="Lost item report">
+      <div class="form-card">
+        <h2>Item details</h2>
+        <p class="form-note" id="report-help">Demo form. All fields are optional; nothing is sent or saved.</p>
+
+        <!-- novalidate lets visitors try this demo without validation pop-ups. -->
+        <!-- Fields have no name attributes, so typed answers stay out of the URL. -->
+        <!-- A label's for value matches its field's id. -->
+        <form action="report-lost.html#report-note" method="get" class="form-grid" aria-describedby="report-help" novalidate>
+          <div class="field">
+            <label for="item">Item name</label>
+            <input type="text" id="item" placeholder="e.g. Backpack" dir="auto">
+          </div>
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category">
+              <option value="">Choose if you know</option>
+              <option value="bags">Bags and luggage</option>
+              <option value="keys">Keys and accessories</option>
+              <option value="electronics">Electronics</option>
+              <option value="books">Books and stationery</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="place">Where did you lose it?</label>
+            <input type="text" id="place" placeholder="e.g. Library" dir="auto">
+          </div>
+          <div class="field">
+            <label for="lost-date">Date lost</label>
+            <input type="date" id="lost-date">
+          </div>
+          <!-- The wide class lets this field use both columns. -->
+          <div class="field wide">
+            <label for="description">Description</label>
+            <textarea id="description" rows="4" placeholder="Colour, size, or anything you remember" dir="auto"></textarea>
+          </div>
+          <div class="field wide">
+            <label for="email">Your email</label>
+            <input type="email" id="email" autocomplete="email" placeholder="you@example.com">
+          </div>
+          <div class="wide">
+            <button class="btn" type="submit">Try report form</button>
+          </div>
+        </form>
+
+        <!-- The matching #report-note in the address makes CSS show this message. -->
+        <p class="demo-note" id="report-note" tabindex="-1">Demo complete. No report was sent or saved.</p>
+      </div>
+
+      <!-- This optional note gives an example without adding another link. -->
+      <aside class="note">
+        <span class="icon" aria-hidden="true">📓</span>
+        <h2>Keep it simple.</h2>
+        <p>A short description is fine. Try something like “Blue backpack, last seen in the library.”</p>
+        <p class="small">Not sure about a date or place? Leave it blank.</p>
+      </aside>
+    </section>
+  </main>
+
+  <!-- The footer keeps useful information together without extra links. -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-title">Lost &amp; Found Journal</div>
+        <p>A little care can make a big difference.</p>
+      </div>
+      <div class="footer-meta">
+        <p>ICT project · 2026</p>
+        <p>Rumaan · Aroosh · Fatima</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
