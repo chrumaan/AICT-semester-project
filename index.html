@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This setting makes the layout fit both phones and computers. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lost &amp; Found Journal: a simple student project for exploring lost and found items.">
+  <title>Home | Lost &amp; Found Journal</title>
+  <!-- Google Fonts provides Quicksand. One stylesheet serves all six pages. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- The body class selects the accent colours for this page. -->
+<body class="page-olive">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The six navigation links are the main way to move around the website. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <strong>Lost &amp; Found</strong><span>THE JOURNAL</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a class="active" aria-current="page" href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="report-lost.html">Report Lost</a></li>
+          <li><a href="found-items.html">Found Items</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- The two main actions are kept together so visitors know where to start. -->
+    <section class="hero container" aria-labelledby="home-title">
+      <div>
+        <p class="eyebrow">Lost &amp; found, made simple</p>
+        <h1 id="home-title">Lost something?<br>Let's find it.</h1>
+        <p class="lead">A friendly place to explore found items and try a simple lost-item report.</p>
+        <div class="actions">
+          <a class="btn" href="report-lost.html">Report Lost</a>
+          <a class="btn btn-outline" href="found-items.html">Browse Found Items</a>
+        </div>
+        <p class="small">A campus project built around everyday kindness.</p>
+      </div>
+
+      <!-- A local photo works even when the website is opened offline. -->
+      <div class="hero-art">
+        <figure class="polaroid tilt-right">
+          <div class="photo photo-cream">
+            <img src="images/backpack.png" alt="Blue fabric backpack on a chair in a library" width="1536" height="1024" decoding="async">
+          </div>
+          <figcaption class="caption">
+            <span class="item-no">Sample found item</span>
+            <h2>Blue backpack</h2>
+            <p>Library · Reading area</p>
+            <span class="sticker">Found!</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- The team panel starts open. HTML handles its expand and collapse action. -->
+    <section class="section container" aria-label="Project team">
+      <details class="intro" id="members" open>
+        <summary>Meet our project team <span class="window-label">ICT project · 3 members</span></summary>
+        <div class="intro-body">
+          <p class="eyebrow">The people behind the project</p>
+          <h2>Made together.</h2>
+          <p>Our three-member project explores a simple way to help lost belongings find their owners.</p>
+          <div class="member-grid">
+            <!-- Each card contains one member's name and student ID. -->
+            <article class="member">
+              <span class="avatar" aria-hidden="true">MR</span>
+              <div><h3>Muhammad Rumaan</h3><p>260201080</p></div>
+            </article>
+            <article class="member">
+              <span class="avatar" aria-hidden="true">AA</span>
+              <div><h3>Aroosh Aamir</h3><p>260201055</p></div>
+            </article>
+            <article class="member">
+              <span class="avatar" aria-hidden="true">FR</span>
+              <div><h3>Fatima Riaz</h3><p>260201028</p></div>
+            </article>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- These cards explain the idea without adding more navigation links. -->
+    <section class="section container" aria-labelledby="features-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Easy to explore</p>
+          <h2 id="features-title">Three simple ways to begin</h2>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="icon" aria-hidden="true">📓</span>
+          <h3>Report an item</h3>
+          <p>Add the details you remember. Our demo form is short, flexible, and easy to try.</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">🎒</span>
+          <h3>Browse found items</h3>
+          <p>View sample belongings with clear photos, locations, and status labels.</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">🔑</span>
+          <h3>Understand the process</h3>
+          <p>See how reporting, matching, and returning an item could work.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- The footer keeps useful information together without extra links. -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-title">Lost &amp; Found Journal</div>
+        <p>A little care can make a big difference.</p>
+      </div>
+      <div class="footer-meta">
+        <p>ICT project · 2026</p>
+        <p>Rumaan · Aroosh · Fatima</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
