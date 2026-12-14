@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This setting makes the layout fit both phones and computers. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lost &amp; Found Journal: a simple student project for exploring lost and found items.">
+  <title>Contact | Lost &amp; Found Journal</title>
+  <!-- Google Fonts provides Quicksand. One stylesheet serves all six pages. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- The body class selects the accent colours for this page. -->
+<body class="page-charcoal">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The six navigation links are the main way to move around the website. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <strong>Lost &amp; Found</strong><span>THE JOURNAL</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="report-lost.html">Report Lost</a></li>
+          <li><a href="found-items.html">Found Items</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a class="active" aria-current="page" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- The heading and short introduction identify the page clearly. -->
+    <section class="page-head container" aria-labelledby="page-title">
+      <p class="eyebrow">Contact</p>
+      <h1 id="page-title">Say hello.</h1>
+      <p class="lead">Share a question or an idea about our project.</p>
+    </section>
+
+    <section class="section container contact-grid" aria-labelledby="contact-title">
+      <div class="form-card">
+        <h2 id="contact-title">Leave a message</h2>
+        <p class="form-note" id="contact-help">Demo form. All fields are optional; nothing is sent or saved.</p>
+
+        <!-- novalidate makes the demo easy to try, even with empty fields. -->
+        <!-- No name attributes are used, so typed details are not put in the URL. -->
+        <form action="contact.html#contact-note" method="get" aria-describedby="contact-help" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="contact-name">Your name (optional)</label>
+              <!-- A plain text field accepts names, initials, and nicknames. -->
+              <input type="text" id="contact-name" autocomplete="name" placeholder="Your name or nickname" aria-describedby="name-help" dir="auto">
+              <p class="small" id="name-help">Use any name or nickname.</p>
+            </div>
+            <div class="field">
+              <label for="contact-email">Your email</label>
+              <input type="email" id="contact-email" autocomplete="email" placeholder="you@example.com">
+            </div>
+            <!-- A textarea provides space for a longer message. -->
+            <div class="field wide">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="4" placeholder="Write your message here" dir="auto"></textarea>
+            </div>
+          </div>
+          <button class="btn" type="submit">Try contact form</button>
+        </form>
+
+        <!-- CSS shows this note when the address ends in #contact-note. -->
+        <p class="demo-note" id="contact-note" tabindex="-1">Demo complete. No message was sent or saved.</p>
+      </div>
+
+      <!-- A description list pairs each contact label with its information. -->
+      <aside class="note">
+        <span class="icon" aria-hidden="true">✉️</span>
+        <h2>The project desk</h2>
+        <dl class="contact-list">
+          <dt>Email</dt>
+          <dd>hello@lostfoundjournal.example</dd>
+          <dt>Hours</dt>
+          <dd>Monday–Friday<br>9:00 am–4:00 pm</dd>
+          <dt>Location</dt>
+          <dd>Campus help desk</dd>
+        </dl>
+        <p class="small">Sample contact details for the ICT project.</p>
+      </aside>
+    </section>
+  </main>
+
+  <!-- The footer keeps useful information together without extra links. -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-title">Lost &amp; Found Journal</div>
+        <p>A little care can make a big difference.</p>
+      </div>
+      <div class="footer-meta">
+        <p>ICT project · 2026</p>
+        <p>Rumaan · Aroosh · Fatima</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

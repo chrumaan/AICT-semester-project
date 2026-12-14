@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This setting makes the layout fit both phones and computers. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lost &amp; Found Journal: a simple student project for exploring lost and found items.">
+  <title>How It Works | Lost &amp; Found Journal</title>
+  <!-- Google Fonts provides Quicksand. One stylesheet serves all six pages. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- The body class selects the accent colours for this page. -->
+<body class="page-charcoal">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The six navigation links are the main way to move around the website. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <strong>Lost &amp; Found</strong><span>THE JOURNAL</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="report-lost.html">Report Lost</a></li>
+          <li><a href="found-items.html">Found Items</a></li>
+          <li><a class="active" aria-current="page" href="how-it-works.html">How It Works</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- This page explains the idea behind the project. -->
+    <section class="page-head container" aria-labelledby="page-title">
+      <p class="eyebrow">How it works</p>
+      <h1 id="page-title">Four straightforward steps.</h1>
+      <p class="lead">From a missing-item report to a happy return.</p>
+    </section>
+
+    <!-- An ordered list gives these steps a clear sequence. -->
+    <section class="section container" aria-labelledby="steps-title">
+      <div class="section-head">
+        <h2 id="steps-title">The process</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">01</span>
+          <span class="icon" aria-hidden="true">📝</span>
+          <h3>Report</h3>
+          <p>Describe the item and where you last saw it. Add only the details you know.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">02</span>
+          <span class="icon" aria-hidden="true">🔎</span>
+          <h3>We Match</h3>
+          <p>Compare details with the found-item list. Automatic matching is a future feature.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">03</span>
+          <span class="icon" aria-hidden="true">🔑</span>
+          <h3>Claim It</h3>
+          <p>In a complete service, an owner would confirm a unique detail before arranging collection.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">04</span>
+          <span class="icon" aria-hidden="true">🎉</span>
+          <h3>Celebrate</h3>
+          <p>Once an item is returned, its listing can be marked “Claimed!” A thank-you is always welcome.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- One short note explains the limits of this classroom version. -->
+    <section class="section container" aria-labelledby="demo-title">
+      <div class="note">
+        <h2 id="demo-title">About this demo</h2>
+        <p>You can explore all six pages and try the forms. Reports, messages, matches, and claims are not processed or saved.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- The footer keeps useful information together without extra links. -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="footer-title">Lost &amp; Found Journal</div>
+        <p>A little care can make a big difference.</p>
+      </div>
+      <div class="footer-meta">
+        <p>ICT project · 2026</p>
+        <p>Rumaan · Aroosh · Fatima</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
